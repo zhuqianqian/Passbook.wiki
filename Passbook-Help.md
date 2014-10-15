@@ -8,7 +8,7 @@ Passbook is a handy app that can save your credential information securely (usin
 
 **Install Passbook**
 
-Passbook for android: Download it from Google Play Store for free or buy the premium version, which is ads free and has additional functions compared to the free version. For a complete list of the differences between the two versions, [[check it here|free-vs-premium]].
+Passbook for android: Download it from [Google Play Store](https://play.google.com/store/apps/details?id=com.z299studio.pbfree) for free.
 
 Passbook for iOS: Available soon.
 
