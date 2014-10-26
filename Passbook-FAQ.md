@@ -24,3 +24,7 @@ A3: No. Your master password is the only key to decrypt the saved data. There is
 **Q4. I refresh another ROM to my Android device and I did not export any data, is it possible for me to get the previous data?**
 
 A4: If you chose a synchronization server before you refresh your system, you can restore all your data to the last synchronized state by choosing that server. Passbook will automatically download the data and you need to use your original master password to unlock the accounts and passwords.
+
+**Q5. Can I get the source code of Passbook?**
+
+A5: Yes but not now. At this time the code is kind of messy, so I have to clean it up and after that it will be available in the Github.
