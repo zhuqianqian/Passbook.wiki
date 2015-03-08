@@ -1,6 +1,6 @@
 **Thank you for using PwdBook and welcome to the help page!**
 
-To check out the frequently asked questions, go to the [[FAQ|passbook-faq]].
+To check out the frequently asked questions, go to the [[FAQ|pwdbook-faq]].
 
 **Introduction**
 
