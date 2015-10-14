@@ -1,6 +1,6 @@
 After you clone or download the source code of Passbook, you _**cannot**_ build it directly since some IDs are not included. You have to add the IDs or change the source to build the project.
 
-You have to use **[Android Studio](http://developer.android.com/tools/studio/index.html)** to build the project with the required Android Build Tools (as specified in build.gradle) installed.
+You have to use **[Android Studio](http://developer.android.com/tools/studio/index.html)** to build the project with the required Android Build Tools (as specified in [build.gradle](https://github.com/zhuqianqian/Passbook/blob/master/build.gradle)) installed.
 
 **If you want to build the free version**, which includes Google Admob Ads, do the following:
 Create a new file under src/free/res/values/ directory and put the following content in the file:
