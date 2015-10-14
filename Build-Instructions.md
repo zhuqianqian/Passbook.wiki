@@ -2,7 +2,7 @@ After you clone or download the source code of Passbook, you _**cannot**_ build 
 
 You have to use **[Android Studio](http://developer.android.com/tools/studio/index.html)** to build the project.
 
-1. If you want to build the free version, which includes Google Admob Ads, do the following:
+**If you want to build the free version**, which includes Google Admob Ads, do the following:
 Create a new file under src/free/res/values/ directory and put the following content in the file:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -13,7 +13,7 @@ Create a new file under src/free/res/values/ directory and put the following con
 ```
 Replace XXX and YYY with your own Google Cloud Project ID and Admob Unit ID respectively. If you do not care about them, just put some random number and it will also do for the build. The output Android App will also function except for the ads and synchronization.
 
-2. If you want to build the paid version, perform these steps:
+**If you want to build the paid version**, perform these steps:
 Create a new file under src/paid/res/values/ directory and put the following content in the file:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
