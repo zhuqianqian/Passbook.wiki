@@ -1,3 +1,3 @@
-[[App Help|pwdbook-help]]
+[[App Help|passbook-help]]
 
-[[FAQ|pwdbook-faq]]
+[[FAQ|passbook-faq]]
