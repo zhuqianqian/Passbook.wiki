@@ -1,8 +1,5 @@
 **Here are a list of Frequently Asked Questions (FAQs).**
 
-**Q0. What is the name, exactly?**
-
-A0: The name is Passbook while it was originally named as "Passbook". Both names are abbreviation forms of "Password Book". The "Passbook", however may cause confusions as quite a few other apps have this name and function differently. As of version 2.0, Passbook has been the official name. 
 
 **Q1. Why should I prefer Passbook to other Password Management tools?**
 
